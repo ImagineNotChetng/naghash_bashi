@@ -1,3 +1,11 @@
+## About Me
+From an early age, despite all the encouragement I received from my parents, I showed no interest in colored pencil drawing, watercolor, or oil painting. What I was really interested in was representing the world around me through geometric shapes and simple lines. Later, during my adolescence, I developed a strong interest in human anatomy and found charcoal drawing to be the most effective way to capture the mechanics of the human body. I spent hours drawing human figures again and again.
+My true aspiration was to become a surgeon and spend my life serving people. However, the educational system came to the conclusion that I was neither smart enough nor academically prepared to pursue that dream. One night, disappointed and devastated, I had a dream about an exceptionally beautiful, naked pregnant woman who was murmuring something. The more I tried to listen, the less I could hear! Deeply inspired by that dream, I began drawing the woman over and over again. I just didn’t want to forget how beautiful she was!
+
+<p align="center">
+<img width="360" height="443" alt="image" src="https://github.com/user-attachments/assets/8f6ed0d4-378a-48b4-82cc-8fe83fe4b620" />
+</p>
+
 # NaghashBashi 🎨🧑‍🎨
 <img width="827" height="476" alt="image" src="https://github.com/user-attachments/assets/35b7fade-ff8f-4980-84d8-ba887160b93f" />
 
